@@ -1,5 +1,14 @@
 # Changelog
 
+## 0.0.52
+
+Needs `@bugdump/sdk` 0.0.52. Released together with it; the code of this package did not change.
+
+### Fixed
+
+- **Native screenshots keep the page's proportions in Electron.** With `screenshotMethod: 'screen-capture'`, an Electron app that answers `getDisplayMedia` with its own frame got a stretched screenshot: the track reported the size of the screen, and the frame was drawn into it.
+- **The widget panel no longer shows on a native screenshot taken without a picker.** When the capture starts at once, as in Electron, the screenshot caught the panel while it was still fading out.
+
 ## 0.0.51
 
 Needs `@bugdump/sdk` 0.0.51. Released together with it; the code of this package did not change.
