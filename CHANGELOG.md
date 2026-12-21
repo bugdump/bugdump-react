@@ -1,5 +1,13 @@
 # Changelog
 
+## 0.0.53
+
+Needs `@bugdump/sdk` 0.0.53. Released together with it; the code of this package did not change.
+
+### Changed
+
+- **The widget panel shows the redrawn BugDump mascot.** The bug in the panel header has a new drawing. The widget's API, layout and sizes stay the same.
+
 ## 0.0.52
 
 Needs `@bugdump/sdk` 0.0.52. Released together with it; the code of this package did not change.

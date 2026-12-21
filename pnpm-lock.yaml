@@ -13,8 +13,8 @@ importers:
         version: 19.3.0
     devDependencies:
       '@bugdump/sdk':
-        specifier: 0.0.52
-        version: 0.0.52
+        specifier: 0.0.53
+        version: 0.0.53
       '@types/react':
         specifier: ^19.2.18
         version: 19.3.0
@@ -36,8 +36,8 @@ importers:
 
 packages:
 
-  '@bugdump/sdk@0.0.52':
-    resolution: {integrity: sha512-/IYb/XS8HPjHKNED/yx5JiArCzpwlUTWhu/sVI0azJxyCzvZZCbIJGdFtH5ly6xUcboK3VZ7F3P6vTwkV/pgyA==}
+  '@bugdump/sdk@0.0.53':
+    resolution: {integrity: sha512-88+wHT/qv46m+gTWSnXXhNDTlhG8CBxh8g2seYYjE1kTcjgVqEEP9aUnpREKVOeXGKJRRTi0gX5UNO7LYkBDZw==}
 
   '@esbuild/aix-ppc64@0.27.7':
     resolution: {integrity: sha512-EKX3Qwmhz1eMdEJokhALr0YiD0lhQNwDqkPYyPhiSwKrh7/4KRjQc04sZ8db+5DVVnZ1LmbNDI1uAMPEUBnQPg==}
@@ -1032,7 +1032,7 @@ packages:
 
 snapshots:
 
-  '@bugdump/sdk@0.0.52':
+  '@bugdump/sdk@0.0.53':
     dependencies:
       '@rrweb/packer': 2.0.1
       '@rrweb/record': 2.0.1
