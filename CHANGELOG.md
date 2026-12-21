@@ -1,5 +1,18 @@
 # Changelog
 
+## 0.0.54
+
+Needs `@bugdump/sdk` 0.0.54. Released together with it; the code of this package did not change.
+
+### Changed
+
+- **User actions name the control that was clicked.** Every button was recorded as `<button>`, and a click on an icon inside a button as `<svg>`. An action now names the control the way a test would find it, for example `<button data-testid="delete-account">Delete account</button>`: its test id, `id`, `name`, `role` and `type`, up to 40 characters of its text, its `aria-label`, `title` and `placeholder`, and the label of a form field. Generated ids such as `:r5:` are left out, and `href` is never recorded.
+- **Actions now carry the text of buttons, links and field labels.** To keep an element's text out, give it the `data-bugdump-mask` attribute or the `bugdump-block` class: inside it, an action keeps only the test id, `id`, `name`, `role` and `type`.
+
+### Fixed
+
+- **A typed value cut in the middle of an emoji no longer breaks the report.** The SDK cuts a typed value at 80 characters. A cut between the two halves of an emoji left half a character, which the database refused.
+
 ## 0.0.53
 
 Needs `@bugdump/sdk` 0.0.53. Released together with it; the code of this package did not change.
