@@ -1,5 +1,15 @@
 # Changelog
 
+## 0.0.55
+
+Needs `@bugdump/sdk` 0.0.55. Released together with it; the code of this package did not change.
+
+### Fixed
+
+- **Session replay no longer fills the memory of a page left open.** The SDK takes a full copy of the page about once a minute, and on a quiet page it kept every copy until 15,000 events had piled up. An app left open for days could grow by gigabytes. It now keeps the last 3 minutes and the copy they start from, however few events there are.
+- **A long recording of a busy page is no longer lost.** A page recording that passed 15,000 events was dropped without a message, and the report arrived without it.
+- **The replay buffer is released when the SDK stops.** After `destroy()`, or once a report is sent and the form is reset, the old events no longer stay in memory.
+
 ## 0.0.54
 
 Needs `@bugdump/sdk` 0.0.54. Released together with it; the code of this package did not change.
